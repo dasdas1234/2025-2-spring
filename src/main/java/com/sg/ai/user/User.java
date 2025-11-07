@@ -1,6 +1,6 @@
 // /sbootblog/src/main/java/com/sg/leo/domain/User.java
 
-package com.sg.ai.domain;
+package com.sg.ai.user;
 
 import lombok.AllArgsConstructor;
 import lombok.Builder;
